@@ -1,0 +1,85 @@
+# Soft DroneLight preset: organic Voronoi/Lloyd stippling with dreamy
+# warm bloom, gentler contrast, and soft silhouette fade.
+
+canvas:
+  orientation: landscape
+  preview_scale: 0.25
+
+crop:
+  auto_orient: true
+  trim_letterbox: true
+  crop_top_pad: 0.78
+  crop_bottom_pad: 1.20
+  crop_side_pad: 1.30
+  subject_scale: 0.80
+  subject_offset_y: -0.02
+  rembg_model: u2net
+  feather_px: 26.0
+  shoulder_fade: 0.22
+
+enhance:
+  clahe_clip: 1.8
+  clahe_grid: 8
+  bilateral_d: 9
+  bilateral_sigma_color: 45.0
+  bilateral_sigma_space: 45.0
+  gamma: 0.96
+  contrast: 1.04
+  shadow_lift: 0.07
+  edge_rim: 0.10
+  face_boost: 0.48
+  face_boost_clip: 2.8
+
+layout:
+  mode: stipple
+  spacing: 19.0
+  stipple_iterations: 14
+  stipple_density_power: 1.12
+  stipple_edge_weight: 0.22
+  seed: 42
+
+sampling:
+  sample_radius_factor: 0.65
+  threshold: 0.09
+  min_opacity: 0.16
+  opacity_gamma: 0.92
+  dot_radius: 3.4
+  radius_variation: 0.38
+
+render:
+  base_color: "#FFE9C4"
+  cool_color: "#D8E4FF"
+  gradient_strength: 0.12
+  color_jitter: 0.045
+  glow: 1.15
+  small_bloom_sigma: 7.0
+  small_bloom_alpha: 0.72
+  large_bloom_sigma: 28.0
+  large_bloom_alpha: 0.48
+  core_hot_boost: 0.22
+  sky_top_color: "#03040A"
+  sky_bottom_color: "#0E162C"
+  sky_horizon_glow: 0.17
+  city_silhouette: true
+  city_color: "#030409"
+  city_height_ratio: 0.065
+
+text:
+  text: "AARZOO"
+  text_grid: finer
+  text_grid_scale: 0.50
+  text_size_ratio: 0.056
+  text_margin_x: 0.045
+  text_margin_y: 0.082
+  text_color: "#FFE2AF"
+  text_glow: 1.70
+  text_dot_radius_scale: 1.30
+  text_threshold: 0.26
+
+animation:
+  fps: 30
+  duration: 6.5
+  fade_in_duration: 2.8
+  fade_order: radial
+  twinkle_amplitude: 0.22
+  twinkle_speed: 2.3

@@ -1,0 +1,83 @@
+# Dense DroneLight preset: high-definition tightly packed dot grid with
+# crisp facial landmark boost and tight controlled optical bloom.
+
+canvas:
+  orientation: landscape
+  preview_scale: 0.25
+
+crop:
+  auto_orient: true
+  trim_letterbox: true
+  crop_top_pad: 0.68
+  crop_bottom_pad: 1.12
+  crop_side_pad: 1.20
+  subject_scale: 0.82
+  subject_offset_y: -0.02
+  rembg_model: u2net
+  feather_px: 14.0
+  shoulder_fade: 0.14
+
+enhance:
+  clahe_clip: 2.8
+  clahe_grid: 10
+  bilateral_d: 5
+  bilateral_sigma_color: 28.0
+  bilateral_sigma_space: 28.0
+  gamma: 0.95
+  contrast: 1.22
+  shadow_lift: 0.05
+  edge_rim: 0.18
+  face_boost: 0.72
+  face_boost_clip: 4.2
+
+layout:
+  mode: grid
+  spacing: 12.0
+  grid_angle: 15.0
+  seed: 42
+
+sampling:
+  sample_radius_factor: 0.55
+  threshold: 0.09
+  min_opacity: 0.20
+  opacity_gamma: 0.80
+  dot_radius: 2.6
+  radius_variation: 0.30
+
+render:
+  base_color: "#FFE9C4"
+  cool_color: "#C4D9FF"
+  gradient_strength: 0.18
+  color_jitter: 0.025
+  glow: 0.90
+  small_bloom_sigma: 4.2
+  small_bloom_alpha: 0.66
+  large_bloom_sigma: 16.0
+  large_bloom_alpha: 0.40
+  core_hot_boost: 0.36
+  sky_top_color: "#020409"
+  sky_bottom_color: "#0C1428"
+  sky_horizon_glow: 0.15
+  city_silhouette: true
+  city_color: "#020307"
+  city_height_ratio: 0.065
+
+text:
+  text: "AARZOO"
+  text_grid: same
+  text_grid_scale: 0.75
+  text_size_ratio: 0.058
+  text_margin_x: 0.045
+  text_margin_y: 0.082
+  text_color: "#FFE6BC"
+  text_glow: 1.50
+  text_dot_radius_scale: 1.25
+  text_threshold: 0.28
+
+animation:
+  fps: 60
+  duration: 6.0
+  fade_in_duration: 2.2
+  fade_order: sweep
+  twinkle_amplitude: 0.15
+  twinkle_speed: 3.1
