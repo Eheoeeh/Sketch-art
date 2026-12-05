@@ -29,6 +29,8 @@ uv sync
 ```
 
 > On first run, `mediapipe` (`face_landmarker.task`) and `rembg` (`u2net.onnx`) download and cache their model weights inside `.dronelight_cache/models/`.
+>
+> For full cross-platform instructions (Windows, macOS, and Linux) when cloning onto a new device, see [SETUP.md](SETUP.md).
 
 ---
 
